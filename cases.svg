@@ -126,6 +126,6 @@
 <text class="find" x="786" y="613.5">HB-UV-001</text>
 <text class="ref" x="1152" y="613.5" text-anchor="end">grafana#62</text>
 <line x1="72" y1="628" x2="1152" y2="628" stroke="#3a2f28" stroke-opacity=".45"/>
-<text class="foot" x="48" y="650">checked 2026-12-16 01:07 UTC from the GitHub API</text>
+<text class="foot" x="48" y="650">checked 2026-12-16 15:57 UTC from the GitHub API</text>
 <text class="foot" x="1152" y="650" text-anchor="end">details: github.com/Git-Hospital/helmbulance#found-in-public-charts</text>
 </svg>

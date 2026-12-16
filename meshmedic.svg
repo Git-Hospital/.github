@@ -45,7 +45,7 @@
 <text class="big" x="426" y="230" fill="#d9a441" style="font-size:30px">v0.5.0</text>
 <text class="meta" x="36" y="272">stars 1  ·  issues 4  ·  PRs 0  ·  last commit 11 days ago  ·  Go  ·  Apache-2.0</text>
 <text class="desc" x="26" y="318">Istio telemetry in, reviewed GitOps pull request out</text>
-<text class="foot" x="26" y="342">checked 2026-12-16 01:07 UTC from the GitHub API</text>
+<text class="foot" x="26" y="342">checked 2026-12-16 15:57 UTC from the GitHub API</text>
 <text class="foot" x="574" y="342" text-anchor="end">MONITOR 02</text>
 <circle class="led" cx="568" cy="314" r="4" fill="#4ade80" filter="url(#neon)"/>
 </svg>
